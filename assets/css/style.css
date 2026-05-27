@@ -1,0 +1,17 @@
+body {
+	margin: 0;
+	padding: 0;
+}
+#ba {
+	--pos: 50%;
+}
+
+/* Overlay clipping */
+.ba-clip {
+	clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+
+/* Handle position */
+.ba-handle {
+	left: var(--pos);
+}
