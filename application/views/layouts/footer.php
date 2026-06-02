@@ -16,9 +16,7 @@
             <div>
 
                 <!-- LOGO -->
-                <h2 class="text-[48px] font-bold text-[#2d3445] leading-none mb-6">
-                    Optico
-                </h2>
+                <img src="<?php echo base_url(); ?>assets/images/logo.png" alt="" class="w-[120px]">
 
                 <!-- DESCRIPTION -->
                 <p class="text-gray-600 text-[16px] leading-7 mb-8">
@@ -34,8 +32,7 @@
                 <!-- SOCIAL ICONS -->
                 <div class="flex items-center gap-4">
 
-                    <a href="#"
-                        class="w-11 h-11 rounded-full border border-gray-400
+                    <a href="#" class="w-11 h-11 rounded-full border border-gray-400
                                flex items-center justify-center
                                text-[#2d3445]
                                hover:bg-[#8cc63f]
@@ -47,8 +44,7 @@
 
                     </a>
 
-                    <a href="#"
-                        class="w-11 h-11 rounded-full border border-gray-400
+                    <a href="#" class="w-11 h-11 rounded-full border border-gray-400
                                flex items-center justify-center
                                text-[#2d3445]
                                hover:bg-[#8cc63f]
@@ -60,8 +56,7 @@
 
                     </a>
 
-                    <a href="#"
-                        class="w-11 h-11 rounded-full border border-gray-400
+                    <a href="#" class="w-11 h-11 rounded-full border border-gray-400
                                flex items-center justify-center
                                text-[#2d3445]
                                hover:bg-[#8cc63f]
@@ -73,8 +68,7 @@
 
                     </a>
 
-                    <a href="#"
-                        class="w-11 h-11 rounded-full border border-gray-400
+                    <a href="#" class="w-11 h-11 rounded-full border border-gray-400
                                flex items-center justify-center
                                text-[#2d3445]
                                hover:bg-[#8cc63f]
@@ -108,8 +102,7 @@
                 <ul class="space-y-4">
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -119,8 +112,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -130,8 +122,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -141,8 +132,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -152,8 +142,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -163,8 +152,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -195,8 +183,7 @@
                 <ul class="space-y-4">
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -206,8 +193,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -217,8 +203,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -228,8 +213,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -239,8 +223,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -250,8 +233,7 @@
                     </li>
 
                     <li>
-                        <a href="#"
-                            class="text-[#2d3445] text-[17px]
+                        <a href="#" class="text-[#2d3445] text-[17px]
                                    hover:text-[#8cc63f]
                                    transition duration-300">
 
@@ -285,7 +267,7 @@
                     <div class="flex gap-4">
 
                         <div class="text-[#8cc63f] text-xl mt-1">
-                            📍
+                            <i class="fa-solid fa-location-dot"></i>
                         </div>
 
                         <div>
@@ -309,7 +291,7 @@
                     <div class="flex items-center gap-4">
 
                         <div class="text-[#8cc63f] text-xl">
-                            📱
+                            <i class="fa-solid fa-phone"></i>
                         </div>
 
                         <p class="text-gray-600 text-[16px]">
@@ -322,7 +304,8 @@
                     <div class="flex items-center gap-4">
 
                         <div class="text-[#8cc63f] text-xl">
-                            ✉
+                            <i class="fa-regular fa-envelope"></i>
+
                         </div>
 
                         <p class="text-gray-600 text-[16px]">
@@ -335,7 +318,8 @@
                     <div class="flex items-center gap-4">
 
                         <div class="text-[#8cc63f] text-xl">
-                            ⏰
+                        <i class="fa-solid fa-clock"></i>
+
                         </div>
 
                         <p class="text-gray-600 text-[16px]">
@@ -354,8 +338,7 @@
         <!-- BOTTOM FOOTER -->
         <!-- ================================================= -->
 
-        <div
-            class="border-t border-gray-300 mt-16 pt-7
+        <div class="border-t border-gray-300 mt-16 pt-7
                    flex flex-col md:flex-row
                    items-center justify-between gap-5">
 
@@ -369,8 +352,7 @@
             <!-- MENU -->
             <div class="flex items-center gap-8">
 
-                <a href="#"
-                    class="text-[#2d3445] text-[16px]
+                <a href="#" class="text-[#2d3445] text-[16px]
                            hover:text-[#8cc63f]
                            transition duration-300">
 
@@ -378,8 +360,7 @@
 
                 </a>
 
-                <a href="#"
-                    class="text-[#2d3445] text-[16px]
+                <a href="#" class="text-[#2d3445] text-[16px]
                            hover:text-[#8cc63f]
                            transition duration-300">
 
@@ -387,8 +368,7 @@
 
                 </a>
 
-                <a href="#"
-                    class="text-[#2d3445] text-[16px]
+                <a href="#" class="text-[#2d3445] text-[16px]
                            hover:text-[#8cc63f]
                            transition duration-300">
 

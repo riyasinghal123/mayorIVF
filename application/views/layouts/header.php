@@ -91,7 +91,7 @@
 
                     <div class="text-green-500">
 
-                        <i class="fa-regular fa-envelope text-3xl"></i>
+                    
 
                     </div>
 

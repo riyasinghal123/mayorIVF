@@ -157,9 +157,7 @@
     </button>
 
 </section>
-<!-- ================================================= -->
 <!-- SECTION 2 -->
-<!-- ================================================= -->
 
 <section class="py-10">
 
@@ -243,11 +241,9 @@
 
 </section>
 
-<!-- ================================================= -->
 <!-- SECTION 3 -->
-<!-- ================================================= -->
 
-<section class="text-center py-16 px-5">
+<section class="text-center py-16 px-5 ">
 
     <p class="text-green-600 font-bold uppercase tracking-[2px] mb-4">
         Best Vision
@@ -274,16 +270,14 @@
 
 </section>
 
-<!-- ================================================= -->
 <!-- SERVICES SECTION -->
-<!-- ================================================= -->
 
 <section class="relative mt-10">
 
     <!-- GREEN SECTION -->
     <div class="bg-[#7cc242] pt-20 md:pt-56">
 
-        <div class="max-w-7xl mx-auto px-5">
+        <div class="max-w-7xl mx-auto px-5 mt-8">
 
             <!-- ================================================= -->
             <!-- CARDS -->
@@ -577,9 +571,7 @@
 
 </section>
 
-<!-- ================================================= -->
 <!-- VIDEO SECTION -->
-<!-- ================================================= -->
 
 <section class="relative w-full min-h-[500px] overflow-hidden">
 
@@ -635,13 +627,8 @@
     </div>
 
 </section>
-</section>
 
-<!-- ================================================= -->
 <!-- ABOUT / BEFORE AFTER SECTION -->
-<!-- ================================================= -->
-
-
 
 <section class="relative overflow-hidden pt-14 md:pt-20 pb-16 md:pb-24">
 
@@ -956,265 +943,137 @@
 </section>
 
 <!-- pending -->
+<section class="py-16 sm:py-20 lg:py-24 px-4 sm:px-6 bg-white">
 
-<section class="py-14 md:py-20 overflow-hidden">
+    <div class="max-w-6xl mx-auto">
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-5">
-
-        <!-- ================================================= -->
-        <!-- TITLE -->
-        <!-- ================================================= -->
-
+        <!-- HEADING -->
         <div class="text-center">
 
-            <p class="text-[#7cc242] uppercase tracking-[3px] font-bold text-xs sm:text-sm mb-4">
-
-                PATIENT TESTIMONIALS
-
+            <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-[#7cc242]">
+                Patient Testimonials
             </p>
 
-            <h2 class="text-[28px] sm:text-[38px] xl:text-[52px] leading-tight text-[#42464e] font-light">
-
+            <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl font-light text-slate-500">
                 READ WHAT SAYS
+            </h2>
 
-                <span class="block font-black">
-
-                    OUR HAPPY PATIENTS
-
-                </span>
-
+            <h2 class="mt-2 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-800">
+                OUR HAPPY PATIENTS
             </h2>
 
         </div>
 
-        <!-- ================================================= -->
         <!-- SLIDER -->
-        <!-- ================================================= -->
+        <div id="ptSlider" class="mt-14">
 
-        <div class="relative mt-14 xl:mt-20 overflow-hidden">
+            <!-- SLIDE -->
+            <div class="pt-slide pt-active grid grid-cols-1 md:grid-cols-2 gap-10">
 
-            <!-- WRAPPER -->
-            <div id="testimonialSlider" class="flex transition-transform duration-700 ease-in-out">
+                <!-- TESTIMONIAL -->
+                <article>
 
-                <!-- ================================================= -->
-                <!-- SLIDE 1 -->
-                <!-- ================================================= -->
+                    <p class="italic leading-relaxed text-slate-500 text-sm sm:text-base">
+                        Long established fact that a reader will be distracted by the readable content of a page when
+                        looking at its layout.
+                    </p>
 
-                <div class="min-w-full shrink-0 grid grid-cols-1 xl:grid-cols-2 gap-12 xl:gap-16">
+                    <div class="mt-8 flex items-center gap-5">
 
-                    <!-- ITEM -->
-                    <div class="text-center xl:text-left">
+                        <img src="https://i.pravatar.cc/160?img=47" alt=""
+                            class="w-20 h-20 rounded-full object-cover ring-1 ring-slate-200">
 
-                        <p
-                            class="text-[#7a7a7a] italic text-[19px] sm:text-[22px] xl:text-[24px] leading-[36px] xl:leading-[42px]">
+                        <div>
 
-                            Long established fact that a reader will be distracted
-                            by the readable content of a page when looking at
-                            it's layout. The point of using Lorem Ipsum
+                            <h4 class="text-sm font-bold uppercase tracking-wider text-[#7cc242]">
+                                Victoria Porter
+                            </h4>
 
-                        </p>
-
-                        <div class="flex flex-col sm:flex-row items-center xl:items-start gap-5 mt-10">
-
-                            <img src="<?php echo base_url(); ?>assets/images/logo3.jpg" alt=""
-                                class="w-[85px] h-[85px] xl:w-[90px] xl:h-[90px] rounded-full object-cover border border-gray-300 p-1">
-
-                            <div class="text-center sm:text-left">
-
-                                <h3 class="text-[#7cc242] uppercase font-bold text-[22px] xl:text-[24px]">
-
-                                    VICTORIA PORTER
-
-                                </h3>
-
-                                <p class="text-[#42464e] text-base xl:text-lg mt-2">
-                                    CEO at Google INC
-                                </p>
-
-                            </div>
+                            <p class="mt-1 text-sm text-slate-500">
+                                CEO at Google INC
+                            </p>
 
                         </div>
 
                     </div>
 
-                    <!-- ITEM -->
-                    <div class="text-center xl:text-left">
+                </article>
 
-                        <p
-                            class="text-[#7a7a7a] italic text-[19px] sm:text-[22px] xl:text-[24px] leading-[36px] xl:leading-[42px]">
+                <!-- TESTIMONIAL -->
+                <article>
 
-                            Long established fact that a reader will be distracted
-                            by the readable content of a page when looking at
-                            it's layout. The point of using Lorem Ipsum
+                    <p class="italic leading-relaxed text-slate-500 text-sm sm:text-base">
+                        Professional, modern and deeply caring. I would recommend this practice to anyone looking for
+                        quality patient-first care.
+                    </p>
 
-                        </p>
+                    <div class="mt-8 flex items-center gap-5">
 
-                        <div class="flex flex-col sm:flex-row items-center xl:items-start gap-5 mt-10">
+                        <img src="https://i.pravatar.cc/160?img=45" alt=""
+                            class="w-20 h-20 rounded-full object-cover ring-1 ring-slate-200">
 
-                            <img src="<?php echo base_url(); ?>assets/images/logo2.jpg" alt=""
-                                class="w-[85px] h-[85px] xl:w-[90px] xl:h-[90px] rounded-full object-cover border border-gray-300 p-1">
+                        <div>
 
-                            <div class="text-center sm:text-left">
+                            <h4 class="text-sm font-bold uppercase tracking-wider text-[#7cc242]">
+                                Maria Flynn
+                            </h4>
 
-                                <h3 class="text-[#7cc242] uppercase font-bold text-[22px] xl:text-[24px]">
-
-                                    MARIA FLYNN
-
-                                </h3>
-
-                                <p class="text-[#42464e] text-base xl:text-lg mt-2">
-                                    CEO at Google INC
-                                </p>
-
-                            </div>
+                            <p class="mt-1 text-sm text-slate-500">
+                                Product Designer
+                            </p>
 
                         </div>
 
                     </div>
 
-                </div>
-
-                <!-- ================================================= -->
-                <!-- SLIDE 2 -->
-                <!-- ================================================= -->
-
-                <div class="min-w-full shrink-0 grid grid-cols-1 xl:grid-cols-2 gap-12 xl:gap-16">
-
-                    <!-- ITEM -->
-                    <div class="text-center xl:text-left">
-
-                        <p
-                            class="text-[#7a7a7a] italic text-[19px] sm:text-[22px] xl:text-[24px] leading-[36px] xl:leading-[42px]">
-
-                            Amazing treatment and friendly doctors.
-                            The entire process was smooth and professional.
-
-                        </p>
-
-                        <div class="flex flex-col sm:flex-row items-center xl:items-start gap-5 mt-10">
-
-                            <img src="<?php echo base_url(); ?>assets/images/logo3.jpg" alt=""
-                                class="w-[85px] h-[85px] xl:w-[90px] xl:h-[90px] rounded-full object-cover border border-gray-300 p-1">
-
-                            <div class="text-center sm:text-left">
-
-                                <h3 class="text-[#7cc242] uppercase font-bold text-[22px] xl:text-[24px]">
-
-                                    JENIFER DOE
-
-                                </h3>
-
-                                <p class="text-[#42464e] text-base xl:text-lg mt-2">
-                                    Designer
-                                </p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- ITEM -->
-                    <div class="text-center xl:text-left">
-
-                        <p
-                            class="text-[#7a7a7a] italic text-[19px] sm:text-[22px] xl:text-[24px] leading-[36px] xl:leading-[42px]">
-
-                            Excellent eye specialists and latest technology.
-                            Highly recommended for eye care treatment.
-
-                        </p>
-
-                        <div class="flex flex-col sm:flex-row items-center xl:items-start gap-5 mt-10">
-
-                            <img src="<?php echo base_url(); ?>assets/images/logo2.jpg" alt=""
-                                class="w-[85px] h-[85px] xl:w-[90px] xl:h-[90px] rounded-full object-cover border border-gray-300 p-1">
-
-                            <div class="text-center sm:text-left">
-
-                                <h3 class="text-[#7cc242] uppercase font-bold text-[22px] xl:text-[24px]">
-
-                                    JOHN SMITH
-
-                                </h3>
-
-                                <p class="text-[#42464e] text-base xl:text-lg mt-2">
-                                    Developer
-                                </p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
+                </article>
 
             </div>
 
         </div>
 
-        <!-- ================================================= -->
-        <!-- NAVIGATION -->
-        <!-- ================================================= -->
+        <!-- ARROWS -->
+        <div class="mt-12 flex items-center justify-center gap-8">
 
-        <div class="flex items-center justify-center gap-10 mt-12 xl:mt-14">
+            <button id="ptPrevBtn" class="text-slate-800 hover:opacity-60 transition">
 
-            <!-- PREV -->
-            <button id="prevBtn"
-                class="text-[30px] xl:text-[35px] text-[#42464e] hover:text-[#7cc242] transition-all duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
 
-                ←
+                    <line x1="19" y1="12" x2="5" y2="12" />
+                    <polyline points="12 19 5 12 12 5" />
 
-            </button>
-
-            <!-- NEXT -->
-            <button id="nextBtn"
-                class="text-[30px] xl:text-[35px] text-[#42464e] hover:text-[#7cc242] transition-all duration-300">
-
-                →
+                </svg>
 
             </button>
 
-        </div>
+            <button id="ptNextBtn" class="text-slate-800 hover:opacity-60 transition">
 
-        <!-- ================================================= -->
-        <!-- CLIENT LOGOS -->
-        <!-- ================================================= -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
 
-        <div
-            class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-10 sm:gap-14 lg:gap-[70px] items-center mt-16 xl:mt-20 opacity-50">
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
 
-            <img src="<?php echo base_url(); ?>assets/images/client-1.png" class="mx-auto w-full max-w-[110px]">
+                </svg>
 
-            <img src="<?php echo base_url(); ?>assets/images/client-2.png" class="mx-auto w-full max-w-[110px]">
-
-            <img src="<?php echo base_url(); ?>assets/images/client-3.png" class="mx-auto w-full max-w-[110px]">
-
-            <img src="<?php echo base_url(); ?>assets/images/client-4.png" class="mx-auto w-full max-w-[110px]">
-
-            <img src="<?php echo base_url(); ?>assets/images/client-5.png" class="mx-auto w-full max-w-[110px]">
-
-            <img src="<?php echo base_url(); ?>assets/images/client-6.png" class="mx-auto w-full max-w-[110px]">
+            </button>
 
         </div>
 
     </div>
 
 </section>
-
 <!-- Pricing Section -->
 <section class="w-full overflow-hidden bg-[#f3f3f5]">
 
-    <!-- ========================= -->
     <!-- TOP GRID CARDS -->
-    <!-- ========================= -->
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6">
 
         <!-- CARD 1 -->
         <div class="group relative overflow-hidden h-[260px] sm:h-[300px] lg:h-[420px] cursor-pointer">
 
-            <img src="assets/images/11-800x650.jpg"
+            <img src="assets/images/04-800x740.jpg"
                 class="w-full h-full object-cover scale-100 group-hover:scale-110 transition-all duration-[1400ms] ease-out" />
 
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all duration-700"></div>
@@ -1245,10 +1104,10 @@
 
         <!-- CARD 2 -->
         <div class="group relative overflow-hidden h-[260px] sm:h-[300px] lg:h-[420px] cursor-pointer">
-            <img src="assets/images/11-800x650.jpg"
+            <img src="assets/images/06-800x650.jpg"
                 class="w-full h-full object-cover group-hover:scale-110 transition-all duration-[1400ms]" />
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all duration-700"></div>
-             <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
 
                 <h3 class="text-white text-xl sm:text-2xl font-bold
                 opacity-0 group-hover:opacity-100 translate-y-6 group-hover:translate-y-0 transition-all duration-700">
@@ -1274,9 +1133,9 @@
 
         <!-- CARD 3 -->
         <div class="group relative overflow-hidden h-[260px] sm:h-[300px] lg:h-[420px] cursor-pointer">
-            <img src="assets/images/11-800x650.jpg" class="w-full h-full object-cover group-hover:scale-110" />
+            <img src="assets/images/08-800x650.jpg" class="w-full h-full object-cover group-hover:scale-110" />
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all duration-700"></div>
-             <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
 
                 <h3 class="text-white text-xl sm:text-2xl font-bold
                 opacity-0 group-hover:opacity-100 translate-y-6 group-hover:translate-y-0 transition-all duration-700">
@@ -1304,7 +1163,7 @@
         <div class="group relative overflow-hidden h-[260px] sm:h-[300px] lg:h-[420px] cursor-pointer">
             <img src="assets/images/11-800x650.jpg" class="w-full h-full object-cover group-hover:scale-110" />
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all duration-700"></div>
-             <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
 
                 <h3 class="text-white text-xl sm:text-2xl font-bold
                 opacity-0 group-hover:opacity-100 translate-y-6 group-hover:translate-y-0 transition-all duration-700">
@@ -1330,9 +1189,9 @@
 
         <!-- CARD 5 -->
         <div class="group relative overflow-hidden h-[260px] sm:h-[300px] lg:h-[420px] cursor-pointer">
-            <img src="assets/images/11-800x650.jpg" class="w-full h-full object-cover group-hover:scale-110" />
+            <img src="assets/images/14-800x740.jpg" class="w-full h-full object-cover group-hover:scale-110" />
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all duration-700"></div>
-             <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
 
                 <h3 class="text-white text-xl sm:text-2xl font-bold
                 opacity-0 group-hover:opacity-100 translate-y-6 group-hover:translate-y-0 transition-all duration-700">
@@ -1358,9 +1217,9 @@
 
         <!-- CARD 6 -->
         <div class="group relative overflow-hidden h-[260px] sm:h-[300px] lg:h-[420px] cursor-pointer">
-            <img src="assets/images/11-800x650.jpg" class="w-full h-full object-cover group-hover:scale-110" />
+            <img src="assets/images/04-800x740.jpg" class="w-full h-full object-cover group-hover:scale-110" />
             <div class="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-all duration-700"></div>
-             <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
+            <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-4 z-10">
 
                 <h3 class="text-white text-xl sm:text-2xl font-bold
                 opacity-0 group-hover:opacity-100 translate-y-6 group-hover:translate-y-0 transition-all duration-700">
@@ -1546,9 +1405,13 @@
                                 Pediatric
                             </span>
 
-                            <span class="text-gray-500 text-sm">
-                                ⏰ February 18, 2018
-                            </span>
+                            <div>
+                                <i class="fa-solid fa-timer"></i>
+                                <span class="text-gray-500 text-sm">
+                                    January 21, 2018
+                                </span>
+                            </div>
+
 
                         </div>
 
@@ -1594,10 +1457,13 @@
                             <span class="bg-[#8cc63f] text-white text-sm font-semibold px-4 py-1 rounded">
                                 Glaucoma
                             </span>
+                            <div>
+                                <i class="fa-solid fa-timer"></i>
+                                <span class="text-gray-500 text-sm">
+                                    January 21, 2018
+                                </span>
+                            </div>
 
-                            <span class="text-gray-500 text-sm">
-                                ⏰ January 21, 2018
-                            </span>
 
                         </div>
 
@@ -1651,9 +1517,9 @@
                 <div class="mb-4 overflow-hidden rounded-md">
 
                     <!-- Question -->
-                    <button class="w-full bg-[#8cc63f] text-white px-6 py-6
+                    <button class="w-full bg-[#8cc63f] text-white px-4 py-4
                                flex items-center justify-between
-                               text-left text-[22px] font-semibold">
+                               text-left text-[18px] font-semibold">
 
                         Do you Provide Consultation for free ?
 
@@ -1681,8 +1547,8 @@
                 <!-- FAQ ITEM -->
                 <div class="bg-white mb-4 rounded-md">
 
-                    <button class="w-full px-6 py-6 flex items-center justify-between
-                               text-left text-[20px] font-semibold text-[#2d3445]
+                    <button class="w-full px-4 py-4 flex items-center justify-between
+                               text-left text-[18px] font-semibold text-[#2d3445]
                                hover:text-[#8cc63f] transition duration-300">
 
                         What are the hospital timings ?
@@ -1696,8 +1562,8 @@
                 <!-- FAQ ITEM -->
                 <div class="bg-white mb-4 rounded-md">
 
-                    <button class="w-full px-6 py-6 flex items-center justify-between
-                               text-left text-[20px] font-semibold text-[#2d3445]
+                    <button class="w-full px-4 py-4 flex items-center justify-between
+                               text-left text-[18px] font-semibold text-[#2d3445]
                                hover:text-[#8cc63f] transition duration-300">
 
                         What is Eye donation?
@@ -1730,9 +1596,7 @@
     </div>
 </section>
 
-<!-- ================================================= -->
 <!-- APPOINTMENT CTA SECTION -->
-<!-- ================================================= -->
 
 <section class="bg-[#8cc63f] py-10">
 
@@ -1744,17 +1608,11 @@
             <div class="flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
 
                 <!-- ICON -->
-                <div class="w-[90px] h-[90px] min-w-[90px]
+                <div class="w-[80px] h-[80px] min-w-[80px]
                            rounded-full bg-white
                            flex items-center justify-center">
 
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.8"
-                        stroke="currentColor" class="w-10 h-10 text-[#2d3445]">
-
-                        <path stroke-linecap="round" stroke-linejoin="round"
-                            d="M2.25 18.75a60.804 60.804 0 0015.798 2.104c2.63 0 5.21-.168 7.702-.49M16.5 6.75V4.5A2.25 2.25 0 0014.25 2.25h-4.5A2.25 2.25 0 007.5 4.5v2.25m9 0h-9m9 0a2.25 2.25 0 012.25 2.25v8.25A2.25 2.25 0 0116.5 19.5h-9A2.25 2.25 0 015.25 17.25V9A2.25 2.25 0 017.5 6.75" />
-
-                    </svg>
+                    <i class="fa-solid fa-headphones text-[30px]"></i>
 
                 </div>
 
@@ -1767,7 +1625,7 @@
 
                     </p>
 
-                    <h2 class="text-white text-[28px] md:text-[40px]
+                    <h2 class="text-white text-[28px] md:text-[30px]
                                font-extrabold leading-tight">
 
                         With Our Doctor OR Call Us On
@@ -1787,7 +1645,7 @@
                 <button class="bg-[#343b4c] hover:bg-black
                            text-white uppercase font-bold
                            tracking-wide
-                           px-10 py-5 rounded-md
+                           px-5 py-3 rounded-md
                            transition-all duration-500">
 
                     Make an Appointment
@@ -1804,200 +1662,199 @@
 <script>
     document.addEventListener("DOMContentLoaded", function () {
 
+        /* =====================================
+           BEFORE / AFTER SLIDER
+        ===================================== */
         const ba = document.getElementById('ba');
 
-        if (!ba) return;
+        if (ba) {
 
-        let dragging = false;
+            let dragging = false;
 
-        function setPos(clientX) {
+            function setPos(clientX) {
+                const rect = ba.getBoundingClientRect();
 
-            const rect = ba.getBoundingClientRect();
+                let x = clientX - rect.left;
+                x = Math.max(0, Math.min(rect.width, x));
 
-            let x = clientX - rect.left;
+                const pct = (x / rect.width) * 100;
+                ba.style.setProperty('--pos', pct + '%');
+            }
 
-            x = Math.max(0, Math.min(rect.width, x));
+            ba.style.setProperty('--pos', '50%');
 
-            const pct = (x / rect.width) * 100;
+            // Desktop
+            ba.addEventListener('mousedown', function (e) {
+                dragging = true;
+                setPos(e.clientX);
+            });
 
-            ba.style.setProperty('--pos', pct + '%');
+            window.addEventListener('mousemove', function (e) {
+                if (!dragging) return;
+                setPos(e.clientX);
+            });
+
+            window.addEventListener('mouseup', function () {
+                dragging = false;
+            });
+
+            // Mobile
+            ba.addEventListener('touchstart', function (e) {
+                dragging = true;
+                setPos(e.touches[0].clientX);
+            }, { passive: true });
+
+            window.addEventListener('touchmove', function (e) {
+                if (!dragging) return;
+                setPos(e.touches[0].clientX);
+            }, { passive: true });
+
+            window.addEventListener('touchend', function () {
+                dragging = false;
+            });
         }
 
-        // Default position
-        ba.style.setProperty('--pos', '50%');
+        /* =====================================
+           TESTIMONIAL CARD SLIDER
+        ===================================== */
+        const testimonialSlider = document.getElementById('testimonialSlider');
+        const testimonialNextBtn = document.getElementById('nextBtn');
+        const testimonialPrevBtn = document.getElementById('prevBtn');
 
-        /* =========================
-           DESKTOP
-        ========================= */
+        if (testimonialSlider) {
 
-        ba.addEventListener('mousedown', function (e) {
-            dragging = true;
-            setPos(e.clientX);
-        });
+            let testimonialCurrentSlide = 0;
+            const testimonialTotalSlides = 2;
 
-        window.addEventListener('mousemove', function (e) {
+            function updateTestimonialSlider() {
+                testimonialSlider.style.transform =
+                    `translateX(-${testimonialCurrentSlide * 100}%)`;
+            }
 
-            if (!dragging) return;
+            if (testimonialNextBtn) {
+                testimonialNextBtn.addEventListener('click', () => {
+                    testimonialCurrentSlide++;
+                    if (testimonialCurrentSlide >= testimonialTotalSlides) {
+                        testimonialCurrentSlide = 0;
+                    }
+                    updateTestimonialSlider();
+                });
+            }
 
-            setPos(e.clientX);
-        });
+            if (testimonialPrevBtn) {
+                testimonialPrevBtn.addEventListener('click', () => {
+                    testimonialCurrentSlide--;
+                    if (testimonialCurrentSlide < 0) {
+                        testimonialCurrentSlide = testimonialTotalSlides - 1;
+                    }
+                    updateTestimonialSlider();
+                });
+            }
 
-        window.addEventListener('mouseup', function () {
-            dragging = false;
-        });
-
-        /* =========================
-           MOBILE
-        ========================= */
-
-        ba.addEventListener('touchstart', function (e) {
-
-            dragging = true;
-
-            setPos(e.touches[0].clientX);
-
-        }, { passive: true });
-
-        window.addEventListener('touchmove', function (e) {
-
-            if (!dragging) return;
-
-            setPos(e.touches[0].clientX);
-
-        }, { passive: true });
-
-        window.addEventListener('touchend', function () {
-
-            dragging = false;
-
-        });
-
-    });
-
-    // slider
-
-    const slider = document.getElementById('testimonialSlider');
-    const nextBtn = document.getElementById('nextBtn');
-    const prevBtn = document.getElementById('prevBtn');
-
-    let currentSlide = 0;
-    const totalSlides = 2;
-
-    // UPDATE SLIDE
-    function updateSlider() {
-
-        slider.style.transform =
-            `translateX(-${currentSlide * 100}%)`;
-
-    }
-
-    // NEXT
-    nextBtn.addEventListener('click', () => {
-
-        currentSlide++;
-
-        if (currentSlide >= totalSlides) {
-            currentSlide = 0;
+            setInterval(() => {
+                testimonialCurrentSlide++;
+                if (testimonialCurrentSlide >= testimonialTotalSlides) {
+                    testimonialCurrentSlide = 0;
+                }
+                updateTestimonialSlider();
+            }, 5000);
         }
 
-        updateSlider();
+        /* =====================================
+           FADE SLIDER (.slide)
+        ===================================== */
+        const fadeSlides = document.querySelectorAll('.slide');
 
-    });
+        if (fadeSlides.length > 0) {
 
-    // PREV
-    prevBtn.addEventListener('click', () => {
+            let fadeCurrent = 0;
 
-        currentSlide--;
+            function showFadeSlide(index) {
 
-        if (currentSlide < 0) {
-            currentSlide = totalSlides - 1;
+                fadeSlides[fadeCurrent].classList.remove(
+                    'active',
+                    'opacity-100'
+                );
+
+                fadeSlides[fadeCurrent].classList.add('opacity-0');
+
+                fadeCurrent =
+                    (index + fadeSlides.length) % fadeSlides.length;
+
+                fadeSlides[fadeCurrent].classList.remove('opacity-0');
+
+                fadeSlides[fadeCurrent].classList.add(
+                    'active',
+                    'opacity-100'
+                );
+            }
+
+            if (testimonialNextBtn) {
+                testimonialNextBtn.addEventListener('click', () => {
+                    showFadeSlide(fadeCurrent + 1);
+                });
+            }
+
+            if (testimonialPrevBtn) {
+                testimonialPrevBtn.addEventListener('click', () => {
+                    showFadeSlide(fadeCurrent - 1);
+                });
+            }
+
+            setInterval(() => {
+                showFadeSlide(fadeCurrent + 1);
+            }, 6000);
         }
 
-        updateSlider();
+        /* =====================================
+           PATIENT TESTIMONIAL SLIDER (.pt-slide)
+        ===================================== */
+        const ptSlides = document.querySelectorAll('.pt-slide');
+        const ptNextBtn = document.getElementById('ptNextBtn');
+        const ptPrevBtn = document.getElementById('ptPrevBtn');
 
-    });
+        if (ptSlides.length > 0) {
 
-    // AUTO SLIDE
-    setInterval(() => {
+            let ptCurrentSlide = 0;
 
-        currentSlide++;
+            function showPTSlide(index) {
 
-        if (currentSlide >= totalSlides) {
-            currentSlide = 0;
+                ptSlides.forEach((slide, i) => {
+
+                    slide.classList.remove('pt-active', 'grid');
+                    slide.classList.add('hidden');
+
+                    if (i === index) {
+                        slide.classList.remove('hidden');
+                        slide.classList.add('pt-active', 'grid');
+                    }
+                });
+            }
+
+            if (ptNextBtn) {
+                ptNextBtn.addEventListener('click', () => {
+                    ptCurrentSlide =
+                        (ptCurrentSlide + 1) % ptSlides.length;
+
+                    showPTSlide(ptCurrentSlide);
+                });
+            }
+
+            if (ptPrevBtn) {
+                ptPrevBtn.addEventListener('click', () => {
+                    ptCurrentSlide =
+                        (ptCurrentSlide - 1 + ptSlides.length) %
+                        ptSlides.length;
+
+                    showPTSlide(ptCurrentSlide);
+                });
+            }
+
+            showPTSlide(0);
         }
-
-        updateSlider();
-
-    }, 5000);
-    const slides = document.querySelectorAll(".slide");
-
-    let current = 0;
-
-    function showSlide(index) {
-
-        slides[current].classList.remove("active", "opacity-100");
-
-        slides[current].classList.add("opacity-0");
-
-        current = (index + slides.length) % slides.length;
-
-        slides[current].classList.remove("opacity-0");
-
-        slides[current].classList.add("active", "opacity-100");
-
-    }
-
-    document.getElementById("nextBtn").addEventListener("click", () => {
-
-        showSlide(current + 1);
-
-    });
-
-    document.getElementById("prevBtn").addEventListener("click", () => {
-
-        showSlide(current - 1);
-
-    });
-
-    // AUTO SLIDE
-    setInterval(() => {
-
-        showSlide(current + 1);
-
-    }, 6000);
-
-    const heroBoxes = document.querySelectorAll(".hero-box");
-
-    heroBoxes.forEach((box) => {
-
-        box.addEventListener("mousemove", (e) => {
-
-            const rect = box.getBoundingClientRect();
-
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-
-            const centerX = rect.width / 2;
-            const centerY = rect.height / 2;
-
-            const moveX = (x - centerX) / 18;
-            const moveY = (y - centerY) / 18;
-
-            box.style.transform =
-                `translate(${moveX}px, ${moveY}px)`;
-
-        });
-
-        box.addEventListener("mouseleave", () => {
-
-            box.style.transform =
-                `translate(0px, 0px)`;
-
-        });
 
     });
 </script>
-
 <style>
     #ba {
         --pos: 50%;
